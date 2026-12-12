@@ -9,7 +9,7 @@ spec:
   project: default
   source:
     repoURL: 'https://github.com/AYOUBBNG/securevault-gitops.git'
-    targetRevision: HEAD
+    targetRevision: fix/security-secrets
     path: charts/securevault-chart
     helm:
       valueFiles:
