@@ -56,7 +56,7 @@ ingress:
   gatewayHost: api.securevault.com
 
 hpa:
-  enabled: false
+  enabled: true
   auth:
     minReplicas: 3
     maxReplicas: 10
