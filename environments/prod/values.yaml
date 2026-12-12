@@ -9,7 +9,7 @@ global:
 image:
   prefix: "securevault-password-manager-"	
   tag: latest
-  pullPolicy: Never
+  pullPolicy: IfNotPresent
 
 replicaCounts:
   discovery: 1
