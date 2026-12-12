@@ -10,9 +10,10 @@ global:
 # Image Repository
 # ═══════════════════════════════════════
 image:
-  registry: securevault-password-manager
+  prefix: "securevault-password-manager-"
   tag: latest
   pullPolicy: IfNotPresent
+
 
 # ═══════════════════════════════════════
 # Replica Counts
