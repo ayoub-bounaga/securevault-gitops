@@ -7,7 +7,7 @@ global:
   domain: securevault.com
 
 image:
-  registry: securevault-password-manager
+  prefix: "securevault-password-manager-"
   tag: latest
   pullPolicy: IfNotPresent
 
